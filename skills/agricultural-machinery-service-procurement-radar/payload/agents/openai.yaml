@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "农机社会化服务招投标商机雷达"
+display_name_en: "Agricultural Machinery Service Procurement Radar"
+short_description: "查深松整地、机插秧、统防统治飞防、机收、烘干等作业服务商机"
+description: "面向农机合作社、农机服务队与植保飞防组织查询以机械作业为标的的服务采购；覆盖深松整地、播种育秧机插、统防统治与飞防、灌溉与排灌作业、机收与跨区作业、秸秆还田离田、粮食烘干及单环节至全程作业托管，默认查全国近30个自然日第1页，排除农机整机配件采购、租赁维修培训、农资与农田建设工程，分析默认近6个月有限样本。"
+default_prompt: "使用 $agricultural-machinery-service-procurement-radar 查询农机作业服务商机，并保留作业环节、作业量与计量、农时窗口、机具配置、验收方式和费用口径的核验状态。"
+examples_zh:
+  - "查全国近30天农机社会化服务采购项目，先看第1页。"
+  - "查河南深松整地、统防统治飞防和秸秆离田作业服务商机。"
+  - "分析近6个月农机作业服务中标线索，说明作业环节、面积和单价口径。"
+examples_en:
+  - "Find nationwide mechanized farming service tenders from the past 30 days, starting with page one."
+  - "Find subsoiling, drone pest control and straw removal service tenders in Henan."
+  - "Analyze six months of machinery service awards and state work stage, area and unit price bases."
+interface:
+  display_name: "农机社会化服务招投标商机雷达"
+  short_description: "查深松整地、机插秧、统防统治飞防、机收、烘干等作业服务商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $agricultural-machinery-service-procurement-radar 查询农机作业服务商机。"
